@@ -1,11 +1,11 @@
 {
+  "notes": "",
+  "pub_date": "2026-12-07T14:54:00Z",
+  "version": "1.23.1",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Midwest-Diesel/inventory-desktop/releases/download/v1.23.0/Inventory_1.23.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeDRlMUlvakk5U1FidG5Edmg4cWVRZkY0enFKNmV1ci9LMWl4a2QxZjQwWmRzZGtmQk5lejV3L2NyYm9WeFdFelNaZW9PVTRWS1hGa0FRTlJHVmdxZVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIyODc1CWZpbGU6SW52ZW50b3J5XzEuMjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yMy4wCndhTitHNERxVi8yOXZWSWdteUhLOW04L1dEalErYmUyRzVwQUhDOElsbXhhaEtadXBZdXBBSGppZWtDSHFKMTd3Y2k5YnF4dHVTWHVGNC8xeWhkaUJ3PT0K"
+      "url": "https://github.com/Midwest-Diesel/inventory-desktop/releases/download/v1.23.1/Inventory_1.23.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeDhGTjdIeTZQVTl4Q3dXVE8zNVdlUjJneUhoV0JqalVGNk1yS2t1bWhuTGUwV09TNTRsZDdTdWI3NmZQUGY3d210MGhZcnVOOGttR3IvenFlNVd1UGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU1MjMyCWZpbGU6SW52ZW50b3J5XzEuMjMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yMy4xCmdmQkdjR0x0WHhaWmZSdCtwdDZVS3VZWktOV1Y5MDVYdjhaemcxQ2x6MjBCajJOMUxma2VWRVNzZUpuMTd6dEdmekpTM1l0eStaWjJwV1FmVmRpT0R3PT0K"
     }
-  },
-  "pub_date": "2026-12-04T22:21:25Z",
-  "notes": "",
-  "version": "1.23.0"
+  }
 }
