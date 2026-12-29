@@ -1,11 +1,11 @@
 {
+  "version": "v1.7.2-staging",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeCtla0Y5ZjJtbXdxTTdvRFZYVmVIOWhGdS9Sdk5UM0ZsNnZvVnZkdXNaTWNjME5USzY1LzlkZXhSUFZXayt6V1RuM1FobTUyWmtWelFvU01CZVVSbmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyMjU0CWZpbGU6SW52ZW50b3J5LVN0YWdpbmdfMS43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4yCmdvUXZsS1dXNzJWajhzVzBxZE5vMjg3ZVpKT0Nnd09DWC9XRnlHazdIVXdCY1cxRXk1ZzAzVE9WcFhxd3NReHp5RzBlWitsaWhPM2ZTbzB4c01SQUNBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeDVUUEpGQlNBU0N2ZVFLZHJFS3J3ZS9SV0tRdWtNOUp0R0I2c0Q1dE5tcThOUnc2eDlIWi84N3phUTdUK2k1YUlmeEl4YjVyc2tmemFpK2lhSDJTbEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgyNTgwCWZpbGU6SW52ZW50b3J5LVN0YWdpbmdfMS43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4yCnc4eFpaWllWUXJuM0hxclhJSXp6d1NrSVZmaTA4SU5PcTZpSHgzRmhPSUdNMmxhdWFxYUtGUC9la2Z5aThjQzBTT1IzZ2lVcGtMY0JzWlJMT1llOUNBPT0K",
       "url": "https://github.com/Midwest-Diesel/inventory-desktop/releases/download/v1.7.2-staging/Inventory-Staging_1.7.2_x64-setup.exe"
     }
   },
-  "version": "v1.7.2-staging",
-  "notes": "",
-  "pub_date": "2026-12-29T22:11:09Z"
+  "pub_date": "2026-12-29T22:16:34Z",
+  "notes": ""
 }
